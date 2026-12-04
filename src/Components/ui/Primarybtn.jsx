@@ -3,7 +3,7 @@ import React from 'react'
 function Primarybtn({text, className, onClick }) {
   return (
     <button
-      className={`text-sm font-bold text-[#FFFFFF] bg-[#2B2B2B] px-[55px] py-[16px] ${className}`}
+      className={`text-[14px] font-bold text-[#FFFFFF] bg-[#2B2B2B] capitalize ${className}`}
       onClick={onClick}
     >
       {text}

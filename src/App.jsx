@@ -6,6 +6,7 @@ import Journalindex from "./Pages/journal/Journalindex";
 import Aboutindex from "./Pages/about/Aboutindex";
 import Rootlayouts from "./Components/layout/Rootlayouts";
 import CustomError from "./Components/common/CustomError";
+import LoginIndex from "./Pages/Login/LoginIndex";
 
 const routes = createRoutesFromElements(
   <Route element ={<Rootlayouts/>}>
@@ -14,6 +15,7 @@ const routes = createRoutesFromElements(
     <Route path="/Shop" element={<Shopindex/>} />
     <Route path="/Contacts" element={<Contactsindex/>} />
     <Route path="/Journal" element={<Journalindex/>} />
+    <Route path="/Login" element={<LoginIndex/>} />
     <Route path="*" element={<CustomError/>} />
 
 
