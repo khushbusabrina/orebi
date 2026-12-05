@@ -28,7 +28,7 @@ function CustomError() {
            <FaSearch  className='absolute bottom-[50%] right-[24px] translate-y-1/2 text-[20px]'/>
          </div>
 
-         <Primarybtn  className ="py-4 px-[50pxg]" text={"Back to Home"} onClick={handelRedirect}/>
+         <Primarybtn  className ="py-4 px-[50px]" text={"Back to Home"} onClick={handelRedirect}/>
          
         </div>
     </Container>

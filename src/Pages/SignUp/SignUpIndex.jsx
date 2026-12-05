@@ -80,7 +80,7 @@ function SignUpIndex() {
                     <div className='w-[508px] flex flex-col h-16 pb-4 border-b border-b-[#D8D8D8]'>
                       <label className='text-[#262626] font-bold text-base'>District</label>
                       <select className="outline-0 text-[#767676] text-[14px] font-dmSans mt-2">
-                          <option value="">Select District</option>
+                          <option value=""> Please Select </option>
                
                           {/* Dhaka Division */}
                           <option value="dhaka">Dhaka</option>
@@ -196,7 +196,7 @@ function SignUpIndex() {
                      No
                    </label>
                 </div>
-                <Primarybtn text="Log in" className='py-4 pl-[83px] pr-[77px] mb-[140px]'/>
+                <Primarybtn text="Sign up" className='py-4 pl-[83px] pr-[77px] mb-[140px]'/>
 
             </form>
         </Container>
