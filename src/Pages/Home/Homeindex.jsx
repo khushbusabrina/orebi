@@ -1,8 +1,12 @@
 import React from 'react'
+import Specialoffer from './Specialoffer'
 
 function Homeindex() {
   return (
-    <div>Homeindex</div>
+   <>
+    <Specialoffer/>
+   </>
+
   )
 }
 
