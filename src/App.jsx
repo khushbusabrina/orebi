@@ -9,6 +9,7 @@ import CustomError from "./Components/common/CustomError";
 import LoginIndex from "./Pages/Login/LoginIndex";
 import SignUpIndex from "./Pages/SignUp/SignUpIndex";
 import Checkoutindex from "./Pages/Checkout/Checkoutindex";
+import Myaccountlayouts from "./Components/layout/Myaccountlayouts";
 
 const routes = createRoutesFromElements(
   <Route element ={<Rootlayouts/>}>
@@ -21,6 +22,14 @@ const routes = createRoutesFromElements(
     <Route path="/signup" element={<SignUpIndex/>} />
     <Route path="/checkout" element={<Checkoutindex/>} />
     <Route path="*" element={<CustomError/>} />
+    <Route   element={<Myaccountlayouts/>}>
+     <Route path="/dashboard" element={"eita dashboard"} />
+    <Route path="/others" element={"eita others"} />
+    <Route path="/downloads" element={"eita downloads"} />
+    <Route path="/address" element={"eita address"} />
+    <Route path="/accountdetails" element={"ata account details"} />
+    </Route>
+
 
 
   </Route>
