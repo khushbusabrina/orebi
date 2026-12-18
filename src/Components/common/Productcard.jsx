@@ -1,11 +1,11 @@
 import React from 'react'
-import Img from '../../Components/ui/Img'
+import Img from '../ui/Img'
 import product1 from '../../assets/product1.jpg'
 import { FaHeart, FaShoppingCart } from 'react-icons/fa'
 import { FaCodeCompare } from 'react-icons/fa6'
 
 
-function Productcart({ image, isNew, discount, name, catagory, price }) {
+function Productcard({ image, isNew, discount, name, catagory, price }) {
   return (
     <section>
        
@@ -54,4 +54,4 @@ function Productcart({ image, isNew, discount, name, catagory, price }) {
   )
 }
 
-export default Productcart
+export default Productcard
