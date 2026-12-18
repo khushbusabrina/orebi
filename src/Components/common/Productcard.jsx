@@ -10,7 +10,7 @@ function Productcard({ image, isNew, discount, name, catagory, price }) {
     <section>
        
         <div>
-         <div className='w-full aspect-[16/16] bg-red-700 relative shadow overflow-hidden group'>
+         <div className='w-full aspect-[16/16]  relative shadow overflow-hidden group'>
            <Img src={image}  alt="img" className=" h-full w-full object-cover"/>
             {
               isNew &&

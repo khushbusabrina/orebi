@@ -8,6 +8,18 @@ import Primarybtn from '../../Components/ui/Primarybtn';
 
 
 const CartIndex = () => {
+const deletitem = (id) => {
+  const updatedCart = [...cart];
+
+  const index = updatedCart.findIndex((item) => item.id === id);
+
+  if (index !== -1) {
+    updatedCart.splice(index, 1);
+  }
+
+  setCart(updatedCart);
+};
+
 const [cart, setCart] = useState(cartdata);
 
 
@@ -53,7 +65,7 @@ const increment = (id) => {
                 cart.map((item,index)=>(
                    <div className='grid grid-cols-4 pl-[20px] items-center w-full h-[160px] border-b border-b-[#F5F7F7] ' key={index}>
                   <div className='flex items-center gap-[40px]'>
-                    <div><IoCloseSharp /></div>
+                    <IoCloseSharp onClick={() => deletitem(item.id)} />
                     <div className='w-25 aspect-16/16 bg-red-800'><Img src={item.image} alt="img"/></div>
                     <div><h5 className='text-base font-bold text-[#262626] font-dmSans capitalize'>{item.name}</h5></div>
                   </div>

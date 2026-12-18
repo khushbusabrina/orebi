@@ -6,7 +6,7 @@ import { productdata } from '../../dummyData/productdata'
 
 function Specialoffer() {
   return (
-    <section className='pb-[106px] pt-[128px]'>
+    <section className='mb-[106px] mt-[128px]'>
         <Container>
             <SectionHeading text="Special Offers"/>
             <div className='mt-12 grid grid-cols-4 gap-10'>
