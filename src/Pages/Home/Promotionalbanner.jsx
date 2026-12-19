@@ -19,7 +19,7 @@ const Promotionalbanner = () => {
                 <img
                 src={item.img}
                 alt="Promotional Banner"
-                className="w-full h-full object-cover rounded-lg"
+                className="w-full h-full object-cover "
               />
              </Link>
             </div>
