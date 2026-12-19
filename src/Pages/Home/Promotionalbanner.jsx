@@ -1,36 +1,34 @@
+
 import React from 'react'
 import Container from '../../Components/common/Container'
-import promotionalbanner1 from '../../assets/promotionalbanner1.jpg'
-import promotionalbanner2 from '../../assets/promotionalbanner2.jpg'
-import promotionalbanner3 from '../../assets/promotionalbanner3.jpg'
-import {Link} from 'react-router'
+import { promoData } from '../../dummyData/promoData'
+import { Link } from 'react-router'
 
 const Promotionalbanner = () => {
   return (
-  <section className='mt-[140px]'>
-     <Container>
-      <div className='flex gap-10'>
-         <div className='w-[780px] h-[780px]'>
-            <Link to="/shop">
-            <img src={promotionalbanner1} alt="img" />
-            </Link>
-         </div>
-         <div className='flex flex-col gap-10'>
-            <div className='w-[784px] h-[370px]'>
-               <Link to="/shop">
-                 <img src={promotionalbanner2} alt="img" />
-               </Link>
+    <section className='mt-[140px]'>
+      <Container>
+        <div className="grid grid-cols-2 grid-rows-2 gap-4">
+
+          {promoData.map((item, index) => (
+            <div
+              key={item.id}
+              className={`${index === 0 ? "row-span-2" : ""}`}
+            >
+             <Link to='/shop'>
+                <img
+                src={item.img}
+                alt="Promotional Banner"
+                className="w-full h-full object-cover rounded-lg"
+              />
+             </Link>
             </div>
-            <div  className='w-[780px] h-[370px]'>
-               <Link to="/shop">
-                 <img src={promotionalbanner3} alt="img" />
-               </Link>
-            </div>
-         </div>
-      </div>
-     </Container>
-  </section>
-)
+          ))}
+
+        </div>
+      </Container>
+    </section>
+  )
 }
 
 export default Promotionalbanner
