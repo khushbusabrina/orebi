@@ -57,7 +57,11 @@ function Navbar() {
                     <FaUser />
                     <FaCaretDown />
                   </div>
-                  <div><FaShoppingCart /></div>
+                  <div>
+                    <Link to='/cart'>
+                      <FaShoppingCart />
+                    </Link>
+                  </div>
                 </div>
              </div>
           </Container>
